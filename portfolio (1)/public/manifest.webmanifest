@@ -1,0 +1,10 @@
+{
+  "name": "Udaya Sri P — Computer Science Student & Web Developer",
+  "short_name": "Udaya Sri P",
+  "description": "Portfolio of Udaya Sri P, a Computer Science student at NIAT exploring Python, web development and AI.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#221b3d",
+  "theme_color": "#221b3d",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
